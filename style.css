@@ -1,0 +1,372 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'General Sans';
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.mini-circle{
+    width: 10px;
+    height: 10px;
+    position: fixed;
+    pointer-events: none;
+    z-index: 99999;
+    transform: translate(-50%, -50%);
+    transition:  all  cubic-bezier(0.19, 1, 0.22, 1) 0.7s;
+    opacity: 0;
+    border-radius: 50%;
+    background-color: #fff;
+}
+
+.main{
+    width: 100%;
+    background-color: black;
+}
+
+.hero{
+    height: 100vh;
+    width: 100%;
+    position: relative ;
+    color: white;
+    background-color: black;
+}
+
+.bounding{
+    width: fit-content;
+    overflow: hidden;
+
+}
+
+.bounding .boundingelem{
+    transform: translateY(100%);
+}
+.nav{
+    width: 100%;
+    padding: 30px 40px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+.hover-underline{
+    position: relative;
+    display: inline;
+    cursor: pointer;
+    overflow: hidden;
+
+}
+
+.hover-underline {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.hover-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 1px;
+  width: 100%;
+  background-color: white;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.hover-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.hover-underline:not(:hover)::after {
+  transform: scaleX(0);
+  transform-origin: right;
+}
+
+.heading{
+    margin-top: 33px;
+}
+
+
+.heading h1{
+    font-size: 10vw;
+    line-height: 1;
+    text-transform: uppercase;
+    font-weight: 900;
+    opacity: .6;
+    margin-left: 30px;
+
+
+}
+.heading .second-h1{
+    margin-left: 170px;
+}
+
+.blocktext{
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+   
+}
+
+.blocktext h5{
+    text-align:right;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+.left-heading{
+    margin-top: 100px;
+    padding-right: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+
+}
+
+.left-heading h5{
+    text-align: right;
+    font-size: 1vw;
+    text-transform: uppercase;
+    margin-top: .5vw;
+}
+
+.hero-footer{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 0 2vw;
+    justify-content: space-between;
+}
+
+.hero-footer a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.icon-set {
+    display: flex;
+    gap: 5px;
+}
+
+.hero-footer .circle{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #888;
+}
+
+.second{
+    /* height: 100vh; */
+    width: 100%;
+    padding-top:200px ;
+    padding-bottom: 140px;
+    color: white;
+    padding-right: 8vw;
+    padding-left: 2vw;
+    background-color: black;
+}
+
+.elem{
+    width: 100%;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3.5vw 3vw;
+    padding-right: 0;
+    border-top: 1px solid #888;
+}
+
+.elem h1{
+    text-transform: uppercase;
+    font-size: 7vw;
+    opacity: .7;
+}
+
+.elemlast{
+    border-bottom: 1px solid #888;
+}
+
+.elem img{
+    position: absolute;
+    z-index: 999;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    height: 140%;
+    top: 0;
+    left: 0;
+    border-radius: 7px;
+    opacity: 0;
+}
+
+
+.work-btn-div{
+    padding: 50px 0;
+
+}
+.view-btn {
+    color: white;
+    background-color: black;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 30px;
+    border: 1px solid white;
+    border-radius: 20px;
+    outline: none;
+    transition:  all 0.5s ease-in-out;
+
+}
+.view-btn:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.logos{
+    overflow: hidden;
+    background-color: black;
+    display: flex;
+    /* justify-content: center; */
+    position: relative;
+     border-top: 1px solid #888;
+    border-bottom: 1px solid #888;
+    
+}
+.logos-slide{
+    
+    animation:  23s slide infinite linear;
+    padding: 60px 0;
+    flex-shrink: 0;
+    display: flex;
+    
+}
+
+@keyframes slide {
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-100%);
+    }
+    
+}
+.logos-slide img{
+    height: 50px;
+    
+    margin: 0 70px;
+}
+
+.about{
+    width: 100%;
+    background-color: black;
+    padding: 10vw 10vw;
+    color: white;
+    padding-left: 32vw;
+    gap: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.about img{
+    width: 220px;
+}
+
+.text-about{
+    width: 26rem;
+
+
+}
+
+.text-about h5{
+    text-transform: uppercase;
+    opacity: .6;
+    margin-bottom: 10px;
+}
+
+.text-about p{
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.text-about a{
+    padding: 12px 23px;
+    border: 1px solid white;
+    border-radius: 100px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition:  all 0.5s ease-in-out;
+}
+.text-about:hover a{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.subscribe{
+    background-color: black;
+    color: white;
+    padding-bottom: 7vw;
+    padding: 20px 30px;
+
+}
+
+.subscribe h5{
+    text-transform: uppercase;
+    opacity: 0.6;
+}
+
+.subscribe h3{
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.footer{
+    display: flex;
+    background-color: black;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 30px;
+    color: white;
+
+}
+.footer-left{
+    display: flex;
+    gap: 20px;
+}
+
+.footer-right{
+    display: flex;
+    gap: 20px;
+}
+
+
+.footer a{
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 17px;
+
+}
